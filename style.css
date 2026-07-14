@@ -1,0 +1,216 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1a1a2e;
+}
+
+/* ===== STICKY NAVBAR ===== */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a2e;
+    padding: 16px 40px;
+}
+
+.logo a {
+    color: #ffffff;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    list-style: none;
+}
+
+.nav-links a:hover {
+    color: #90caf9;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    text-align: center;
+    padding: 80px 40px;
+    background-color: #1565c0;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #bbdefb;
+    max-width: 600px;
+    margin: 0 auto 32px;
+    line-height: 1.7;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1565c0;
+    padding: 14px 36px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-hero:hover {
+    background-color: #e3f2fd;
+}
+
+/* ===== BLOG SECTION ===== */
+.blog-section {
+    padding: 60px 40px;
+}
+
+.blog-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 36px;
+    color: #1a1a2e;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+/* ===== CARD — position: relative ===== */
+.card {
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.card img {
+    width: 200px;
+    height: 200px;
+    display: block;
+    margin: 40px 0px 10px;
+    object-fit: contain;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    color: #1a1a2e;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.6;
+}
+
+.card:hover{
+    transform: translateY(-8px); transition:0.3s;
+     transition: 0.3s;
+}
+.btn-card {
+    display: inline-block;
+    background-color: #1565c0;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    text-align: center;
+}
+
+.btn-card:hover {
+    background-color: #0d47a1;
+}
+
+/* ===== BADGE — position: absolute ===== */
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.badge.featured {
+    background-color: #1565c0;
+    color: #ffffff;
+}
+
+.badge.new {
+    background-color: #2e7d32;
+    color: #ffffff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 24px;
+    background-color: #1a1a2e;
+    color: #888888;
+    font-size: 13px;
+}
+
+/* ===== FIXED BACK TO TOP — position: fixed ===== */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+    background-color: #1565c0;
+    color: #ffffff;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top:hover {
+    background-color: #0d47a1;
+}
